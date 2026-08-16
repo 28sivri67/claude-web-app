@@ -28,3 +28,7 @@ There is no test runner configured yet. If you add one (Vitest is the natural fi
 - **Linting**: flat-config ESLint (`eslint.config.js`) using `typescript-eslint`, `eslint-plugin-react-hooks`, and `eslint-plugin-react-refresh`.
 
 There is no routing, state management, or API layer yet — add and document them here once introduced.
+
+## Design docs (`docs/`)
+
+Concept/spec docs for planned assets or features live under `docs/` before any implementation exists — e.g. `docs/assets/character-fish-horns.md` specs a game character sprite (generation prompt, design notes, intended destination `src/assets/characters/`) even though no art or game code has landed yet. Check `docs/` for this kind of forward-looking spec before assuming a feature is unplanned just because it's absent from `src/`.
