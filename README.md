@@ -2,6 +2,8 @@
 
 Starter scaffold built with React + Vite + TypeScript.
 
+Repo: https://github.com/28sivri67/claude-web-app
+
 ## Getting Started
 
 Requires [Node.js](https://nodejs.org/) (LTS) and npm.
