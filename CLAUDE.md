@@ -4,6 +4,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project status
 
+Repo: https://github.com/28sivri67/claude-web-app
+
 This is a freshly scaffolded React + Vite + TypeScript app. It currently contains only the default starter page (`src/App.tsx`) — no real features have been built yet. Update this file as the architecture develops (routing, state management, API layer, etc.).
 
 **Node.js is not installed on the machine this scaffold was created on.** Install Node.js (LTS) and run `npm install` before anything else will work. `node_modules/` and `dist/` are gitignored and not present in a fresh checkout.
